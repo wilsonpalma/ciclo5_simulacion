@@ -1,0 +1,4 @@
+# Dependencias del proyecto Monte Carlo Pi Estimator
+# Generado con: pip freeze > requirements.txt
+
+numpy==1.26.4
