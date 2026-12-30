@@ -125,9 +125,9 @@ comparacion_modelos_simulacion_python/
 | Aspecto | Detalle |
 |---------|---------|
 | **Herramienta** | Nemotron 3 Ultra (NVIDIA) via OpenRouter |
-| **Alcance** | Diseño de arquitectura MVC, implementación de los 4 modelos matemáticos, controlador, vista de gráficas, README, requirements.txt |
-| **Prompts principales** | 1. *"Implementa 4 modelos de simulación (determinista, discreto, estocástico, continuo con Euler) en Python usando arquitectura MVC con patrones de diseño, para comparar crecimiento poblacional"*<br>2. *"Genera requirements.txt y README.md siguiendo normas UNL: sin espacios en nombres, declarar IA, estructura de carpetas MVC"* |
-| **Revisión humana** | Todo el código fue revisado, comprendido y validado por el estudiante antes de entrega. Se entiende la matemática detrás de cada modelo y la arquitectura implementada. |
+| **Alcance** | Generación del esqueleto/estructura base: arquitectura MVC (carpetas model/view/controller), clases base con docstrings, controlador, vista de gráficas, README base, requirements.txt |
+| **Prompts principales** | 1. *"Genera la estructura base (esqueleto) en Python para comparar 4 modelos de simulación (determinista, discreto, estocástico, continuo con Euler) con arquitectura MVC. Solo realiza un esqueleto/estructura base: carpetas, clases principales con docstrings, requirements.txt, README base. El estudiante implementará la lógica matemática de cada modelo, controlador y visualización."*<br>2. *"Genera requirements.txt y README.md siguiendo normas UNL: sin espacios en nombres, declarar IA, estructura de carpetas MVC. El estudiante completará los detalles."* |
+| **Revisión humana** | Todo el código fue revisado, comprendido, completado y validado por el estudiante antes de entrega. Se entiende la matemática detrás de cada modelo y la arquitectura implementada. |
 
 ---
 

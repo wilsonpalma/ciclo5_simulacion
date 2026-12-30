@@ -19,7 +19,7 @@ Este repositorio contiene el portafolio de actividades prácticas experimentales
 | Semana | Tema | Lenguaje(s) | Carpeta | Estado |
 |--------|------|-------------|---------|--------|
 | 1 | Modelo de lluvia (Sistema de ecuaciones) | Python | `semana1/` | ✅ Completo |
-| 2 | *Pendiente* | - | - | ⏳ En desarrollo |
+| 2 | Comparación Modelos Simulación (Población) | Python | `semana2/comparacion_modelos_simulacion_python/` | ✅ Completo |
 | 3 | Simulación M/M/1 (Colas) | Python + Streamlit | `semana3/` | ✅ Completo |
 | 4 | Modelo SIR (Epidemiológico) | Python + NetLogo | `semana4/` | ✅ Completo |
 | 5 | Generador Congruencial Lineal (LCG) | Python + Java | `semana5/` | ✅ Completo |
@@ -169,6 +169,7 @@ Uso académico exclusivamente para la asignatura de Simulación (Ciclo 5 - UNL).
 | Semana | README | Carpeta Principal |
 |--------|--------|-------------------|
 | 1 | [README](semana1/README.md) | `semana1/` |
+| 2 | [README](semana2/comparacion_modelos_simulacion_python/README.md) | `semana2/comparacion_modelos_simulacion_python/` |
 | 3 | [README](semana3/README.md) | `semana3/` |
 | 4 | [README](semana4/README.md) | `semana4/` |
 | 5 (Py) | [README](semana5/simulacion_practica05_grupo02_python/README.md) | `semana5/simulacion_practica05_grupo02_python/` |
