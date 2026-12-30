@@ -1,0 +1,45 @@
+# Entornos virtuales Python
+venv/
+.venv/
+env/
+.env/
+
+# Caché Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compilados Java
+*.class
+out/
+bin/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Archivos temporales
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Entornos virtuales en subcarpetas
+semana*/**/venv/
+semana*/**/.venv/
+semana*/**/__pycache__/
+semana*/**/*.py[cod]
+semana*/**/out/
+semana*/**/*.class

@@ -79,13 +79,13 @@ python/
 
 ### Prompt Utilizado para el Desarrollo del Codigo
 
-> Actua como desarrollador de software educativo. Necesito implementar en Python una simulacion para validar numeros pseudoaleatorios usando el metodo congruencial lineal (LCG) y aplicar las pruebas estadisticas Chi-Cuadrado y Kolmogorov-Smirnov. La arquitectura debe seguir el patron MVC con carpetas separadas model/, view/, controller/. El codigo debe ser claro y entendible para un estudiante de 5to ciclo de computacion. Incluye generacion de graficos con matplotlib. No escribas el informe final, solo el codigo funcional.
+> Genera la estructura base (esqueleto) en Python para validación estadística de números pseudoaleatorios (LCG + Chi-Cuadrado + Kolmogorov-Smirnov). Arquitectura MVC con carpetas model/view/controller. Solo realiza un esqueleto/estructura base: carpetas, clases principales con docstrings, requirements.txt, README base. El estudiante implementará la lógica del LCG, pruebas estadísticas, gráficos matplotlib y menú interactivo.
 
 ### Herramientas de IA Utilizadas
 
-- **Herramienta**: GitHub Copilot / ChatGPT (modelo GPT-4)
-- **Alcance**: Consultas sobre estructura MVC, implementacion de pruebas estadisticas, generacion de graficos matplotlib, y organizacion del codigo
-- **Responsabilidad**: El estudiante reviso, entendio y adapto todo el codigo generado segun los requisitos de la practica y las normas de la asignatura.
+- **Herramienta**: GitHub Copilot / ChatGPT (modelo GPT-4) / Nemotron 3 Ultra (NVIDIA)
+- **Alcance**: Generación del esqueleto/estructura base MVC, consultas sobre estructura MVC, implementación de pruebas estadísticas, generación de gráficos matplotlib, organización del código
+- **Responsabilidad**: El estudiante revisó, entendió, completó la lógica, probó y adaptó todo el código según los requisitos de la práctica y las normas de la asignatura.
 
 ---
 

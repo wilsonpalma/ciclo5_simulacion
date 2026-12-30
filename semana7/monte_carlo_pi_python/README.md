@@ -153,16 +153,16 @@ PREGUNTAS DE CONTROL
 
 ## Declaración de Uso de IA
 
-Se utilizó IA generativa (ChatGPT/Claude) para:
-- Generar una versión inicial (boceto) de la arquitectura MVC completa en Python: estructura de carpetas, clases del modelo (MonteCarloPi, ResultadoExperimento, Statistics), vista de consola y controlador
-- Generar la implementación equivalente en Java con la misma arquitectura MVC
+Se utilizó IA generativa (Nemotron 3 Ultra / ChatGPT / Claude) para:
+- Generar el esqueleto/estructura base de la arquitectura MVC en Python: estructura de carpetas, clases del modelo (MonteCarloPi, ResultadoExperimento, Statistics), vista de consola y controlador con docstrings
+- Generar la estructura base equivalente en Java con la misma arquitectura MVC
 - Consultar conceptos teóricos del método Monte Carlo y fórmula de estimación de π
 - Redactar la documentación base del README (estructura, instalación, uso, preguntas de control)
 
-El estudiante revisó, probó, corrigió y validó todo el código entregado; adaptó la salida de consola a codificación ASCII para compatibilidad en Windows; verificó que ambas versiones (Python y Java) producen resultados consistentes con la misma semilla; y confirmó el cumplimiento de los requisitos de la guía (tamaños de muestra, métricas, preguntas de control).
+El estudiante revisó, probó, completó la lógica, corrigió y validó todo el código entregado; adaptó la salida de consola a codificación ASCII para compatibilidad en Windows; verificó que ambas versiones (Python y Java) producen resultados consistentes con la misma semilla; y confirmó el cumplimiento de los requisitos de la guía (tamaños de muestra, métricas, preguntas de control).
 
 **Prompt principal utilizado para la generación de código:**
-> Implementa el método de Monte Carlo para estimar π en Python con arquitectura MVC (model/view/controller). Tamaños de muestra: 1000, 10000, 100000, 1000000. Debe mostrar: π estimado, error absoluto, tiempo de ejecución. Incluye análisis de convergencia y las 5 preguntas de control de la guía. Sin gráficos, solo consola. Código limpio y entendible para estudiante de 5to ciclo.
+> Genera la estructura base (esqueleto) en Python para Monte Carlo π con arquitectura MVC (model/view/controller). Tamaños de muestra: 1000, 10000, 100000, 1000000. Solo realiza un esqueleto/estructura base: carpetas, clases principales con docstrings, requirements.txt, README base. El estudiante implementará la lógica de Monte Carlo (π estimado, error absoluto, tiempo, análisis convergencia, 5 preguntas control). Sin gráficos, solo consola.
 
 ## Autor
 

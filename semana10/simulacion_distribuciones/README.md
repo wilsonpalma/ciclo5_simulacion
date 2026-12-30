@@ -146,20 +146,20 @@ APE10/
 ## 🤖 Declaración de Uso de Inteligencia Artificial
 
 > **Herramienta utilizada:** Nemotron 3 Ultra (NVIDIA) via OpenRouter\
-> **Alcance:** Generación completa de la arquitectura de código, implementación de todos los módulos (model, view, controller), patrones de diseño MVC, documentación técnica, y este README.\
+> **Alcance:** Generación del esqueleto/estructura base de la arquitectura de código (model, view, controller), patrones de diseño MVC, documentación técnica base, y este README.\
 > **Prompts principales utilizados:**
 >
-> 1. *"Genera una arquitectura MVC en Python para simular 9 distribuciones de probabilidad (Uniforme, Beta, Erlang, Triangular, Exponencial, Gamma, Poisson, Johnson, Normal) con 10,000 muestras cada una, cálculo de estadísticas teóricas vs experimentales, gráficos con histogramas y curvas teóricas, y una CLI interactiva. Seguir patrones de diseño, código modular, simple para estudiantes."*
+> 1. *"Genera la estructura base (esqueleto) en Python para simular 9 distribuciones de probabilidad con arquitectura MVC (model/view/controller). 10,000 muestras cada una, semilla fija 42. Solo realiza un esqueleto/estructura base: carpetas, clases principales con docstrings (DistributionConfig, DistributionSampler, DistributionPlotter, CLI), requirements.txt, README base. El estudiante implementará la generación de muestras, cálculos estadísticos, gráficos Matplotlib, CLI interactiva y modo headless."*
 >
-> 2. *"Implementa el modelo con parámetros documentados y justificados para cada distribución, incluyendo aplicaciones en computación. Usa semilla fija 42 para reproducibilidad."*
+> 2. *"Genera el esqueleto del modelo con parámetros documentados para cada distribución (Uniforme, Beta, Erlang, Triangular, Exponencial, Gamma, Poisson, Johnson, Normal), incluyendo aplicaciones en computación. Clases base con docstrings. El estudiante completará la lógica de generación y cálculos teóricos."*
 >
-> 3. *"Crea la vista con gráficos Matplotlib: histogramas normalizados + PDF/PMF teórica + líneas de media experimental y teórica. Incluye gráfico resumen 3x3."*
+> 3. *"Genera el esqueleto de la vista con funciones de gráficos Matplotlib (stubs con docstrings): histogramas normalizados + PDF/PMF teórica + líneas de media. Incluye gráfico resumen 3x3. El estudiante implementará el código completo de visualización."*
 >
-> 4. *"Desarrolla controlador que coordine modelo y vista, modo headless para automatización, y analizador de resultados con reporte de interpretación y exportación CSV."*
+> 4. *"Genera el esqueleto del controlador: coordinación modelo-vista, modo headless para automatización, analizador de resultados con reporte y exportación CSV. Firmas de métodos + docstrings. El estudiante implementará la lógica completa."*
 >
-> 5. *"Genera requirements.txt y README.md completo con estructura de carpetas, instrucciones de instalación, declaración de IA, y cumplimiento de normas de la asignatura (sin espacios en nombres, sin .venv, etc.)."*
+> 5. *"Genera requirements.txt y README.md base con estructura de carpetas, instrucciones de instalación, declaración de IA, y cumplimiento de normas de la asignatura. El estudiante completará detalles técnicos, resultados y ejemplos."*
 >
-> **Nota:** El código fue revisado, adaptado y validado por el equipo estudiantil para asegurar comprensión completa y cumplimiento de requisitos académicos.
+> **Nota:** El código fue revisado, completado, adaptado y validado por el equipo estudiantil para asegurar comprensión completa y cumplimiento de requisitos académicos.
 
 ---
 

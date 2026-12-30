@@ -1,30 +1,25 @@
-# Entornos virtuales (nunca se suben al repositorio)
-.venv/
-.venv-*/
+# Entornos virtuales
 venv/
+.venv/
 env/
-ENV/
 
-# Python
+# Caché Python
 __pycache__/
 *.py[cod]
-*.egg-info/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
+*$py.class
 
-# Editores y sistema
-.vscode/
-.idea/
-*.swp
+# Archivos temporales
+*.log
 *.tmp
 .DS_Store
-Thumbs.db
 
-# Secretos y configuración local
-secrets.toml
-*.local
+# Jupyter
+.ipynb_checkpoints/
 
-# Resultados o salidas generadas que no forman parte del código fuente
-resultados/
-salidas/
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit
+.streamlit/

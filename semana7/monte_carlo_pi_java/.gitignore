@@ -1,0 +1,14 @@
+# Compilados Java
+*.class
+out/
+bin/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Archivos temporales
+*.log
+*.tmp
+.DS_Store

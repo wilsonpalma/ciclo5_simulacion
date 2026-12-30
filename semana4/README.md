@@ -95,3 +95,18 @@ Para consultar opciones: `python main.py --help`. Los parámetros modificables
 sirven para experimentar; la entrega usa los valores predeterminados de la guía.
 Para futuras comparaciones, las otras implementaciones deberán compartir también
 la regla de contactos. Compartir semilla entre lenguajes no garantiza series idénticas.
+
+## Declaración de Uso de Inteligencia Artificial
+
+**Herramienta utilizada:** Nemotron 3 Ultra (NVIDIA) via OpenCode / ChatGPT (GPT-4)
+
+**Alcance de la asistencia:**
+- ✅ Diseño de arquitectura modular (modelo/simulación/resultados/pruebas)
+- ✅ Generación del esqueleto/estructura base: carpetas, clases principales con docstrings, requirements.txt
+- ✅ Consultas sobre modelo SIR, reglas de transición, exportación CSV para NetLogo
+- ✅ Redacción base de este README
+
+**Responsabilidad del estudiante:** Revisión, completado de la lógica matemática (motor SimPy, reglas de contagio/recuperación), validación de resultados experimentales, ejecución de pruebas y adaptación a la guía.
+
+**Prompt principal utilizado:**
+> Genera la estructura base (esqueleto) en Python para APE 4: simulación SIR discreta por agentes con SimPy. Arquitectura modular: config.py, modelo/, simulacion/, resultados/, pruebas/. Solo realiza un esqueleto/estructura base: carpetas, clases con docstrings, requirements.txt. El estudiante implementará la lógica de contagio/recuperación, exportación CSV, gráficas y pruebas.

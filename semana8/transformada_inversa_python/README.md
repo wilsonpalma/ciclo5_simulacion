@@ -145,13 +145,13 @@ simulacion-ape008-transformada-inversa/
 
 **Prompts principales utilizados:**
 
-> **Prompt 1 (Inicial):** *"Necesito que me generes solo lo respectivo al código, lo que quiero es que realices la actividad de principio a fin de la actividad descrita en el documento 'ape_guia simulacion semana 8 (Repaired).pdf' usando patrones de diseño (MVC), Python, requirements.txt, arquitectura modular sencilla para estudiantes, incluir frontend (consola + gráficos), y README con declaración de IA."*
+> **Prompt 1 (Inicial):** *"Genera la estructura base (esqueleto) en Python para Transformada Inversa (APE 008) con arquitectura MVC (model/view/controller). Distribuciones: Uniforme U(0,1) y Exponencial con λ=0.5,1.0,2.0. Solo realiza un esqueleto/estructura base: carpetas model/view/controller, clases principales con docstrings, requirements.txt, CLI base con argparse, README base. El estudiante implementará la lógica matemática (X = -ln(1-U)/λ), visualizaciones Matplotlib, y validación experimental."*
 
-> **Prompt 2 (Continuación):** *"Continúa con el desarrollo del código según las reglas internas de la asignatura: MVC obligatorio, no subir venv, requirements.txt obligatorio, múltiples scripts, arquitectura modular sencilla, nombres snake_case, datos sintéticos, declaración de IA en README."*
+> **Prompt 2 (Continuación):** *"Continúa con el desarrollo del código según las reglas internas de la asignatura: MVC obligatorio, no subir venv, requirements.txt obligatorio, múltiples scripts, arquitectura modular sencilla, nombres snake_case, datos sintéticos, declaración de IA en README. El estudiante completará la implementación matemática y gráficos."*
 
-**Partes desarrolladas por IA:** 100% de la estructura de código, implementación matemática, visualizaciones, CLI y documentación técnica.
+**Partes desarrolladas por IA:** Estructura de código (esqueleto MVC), CLI base, documentación técnica base, estructura de visualizaciones.
 
-**Partes revisadas/adaptadas por el estudiante:** Verificación de fórmulas contra la guía del docente, validación de resultados experimentales vs teóricos, ajuste de parámetros (tamaño muestra=10000, lambdas=[0.5,1.0,2.0], seed=42).
+**Partes revisadas/completadas por el estudiante:** Implementación matemática completa (Transformada Inversa), visualizaciones Matplotlib, validación de fórmulas contra guía, ajuste de parámetros (tamaño muestra=10000, lambdas=[0.5,1.0,2.0], seed=42), pruebas de ejecución.
 
 ---
 

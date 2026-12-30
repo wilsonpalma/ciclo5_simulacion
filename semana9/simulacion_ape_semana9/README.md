@@ -201,59 +201,44 @@ output/
 
 ### Alcance de la asistencia
 - ✅ Diseño de arquitectura MVC (patrón solicitado por docente)
-- ✅ Implementación completa de capas `model/`, `view/`, `controller/`
-- ✅ Algoritmo vectorizado de aceptación-rechazo con NumPy
-- ✅ Visualizaciones Matplotlib (4 tipos + figura compuesta 2×2)
-- ✅ Interfaz Streamlit interactiva con pestañas educativas
-- ✅ Controlador CLI con argparse y exportación CSV/JSON
-- ✅ Estructura de carpetas, `requirements.txt`, `.gitignore`, `README.md`
-- ✅ Comentarios docstring, type hints, validaciones, manejo de errores
+- ✅ Generación del esqueleto/estructura base de capas `model/`, `view/`, `controller/`
+- ✅ Estructura base del algoritmo vectorizado de aceptación-rechazo con NumPy
+- ✅ Estructura base de visualizaciones Matplotlib (4 tipos + figura compuesta 2×2)
+- ✅ Estructura base de interfaz Streamlit interactiva con pestañas educativas
+- ✅ Estructura base de controlador CLI con argparse y exportación CSV/JSON
+- ✅ Estructura de carpetas, `requirements.txt`, `.gitignore`, `README.md` base
+- ✅ Comentarios docstring, type hints, validaciones, manejo de errores (esqueleto)
 
 ### Prompts principales utilizados
 
-> **Prompt 1 (Arquitectura):**
+> **Prompt 1 (Arquitectura - Esqueleto):**
 > ```
-> Necesito implementar el método de aceptación-rechazo de Von Neumann para la práctica APE 009 de Simulación (Semana 9).
-> Requisitos: arquitectura MVC obligatoria (model/view/controller), Python, patrones de diseño, requirements.txt,
-> no script monolítico, simple para estudiantes, incluir frontend (Streamlit), README con declaración IA.
-> Distribuciones: f(x)=2x/g(x)=1 M=2 y f(x)=3x²/g(x)=1 M=3. N=1000,5000,10000.
+> Genera la estructura base (esqueleto) en Python para Aceptación-Rechazo Von Neumann (APE 009) con arquitectura MVC (model/view/controller). Distribuciones: f(x)=2x/g(x)=1 M=2 y f(x)=3x²/g(x)=1 M=3. N=1000,5000,10000. Solo realiza un esqueleto/estructura base: carpetas, dataclasses DistributionPair, clases base con docstrings, requirements.txt, CLI base, README base. El estudiante implementará el algoritmo vectorizado, visualizaciones, Streamlit GUI y controlador completo.
 > ```
 
-> **Prompt 2 (Modelo - Distribuciones y Algoritmo):**
+> **Prompt 2 (Modelo - Esqueleto Distribuciones y Algoritmo):**
 > ```
-> Implementa model/distributions.py con dataclasses DistributionPair para f(x)=2x, g(x)=1, M=2, ET=50%
-> y f(x)=3x², g(x)=1, M=3, ET=33.33%. Incluye target_pdf, proposed_pdf como callables.
-> Implementa model/acceptance_rejection.py con AcceptanceRejectionResult dataclass y run_acceptance_rejection()
-> vectorizado con NumPy. Algoritmo: generar X~Uniform, U~Uniform, R=f(X)/(M*g(X)), aceptar si U<=R.
+> Genera el esqueleto de model/distributions.py con dataclasses DistributionPair para f(x)=2x, g(x)=1, M=2, ET=50% y f(x)=3x², g(x)=1, M=3, ET=33.33%. Incluye target_pdf, proposed_pdf como callables (stubs). Genera esqueleto de model/acceptance_rejection.py con AcceptanceRejectionResult dataclass y run_acceptance_rejection() (firma + docstring). El estudiante implementará la lógica vectorizada NumPy: X~Uniform, U~Uniform, R=f(X)/(M*g(X)), aceptar si U<=R.
 > ```
 
-> **Prompt 3 (Vista - Visualizaciones):**
+> **Prompt 3 (Vista - Esqueleto Visualizaciones):**
 > ```
-> Crea view/visualization.py con 4 gráficas Matplotlib: (1) f(x) vs g(x) vs M*g(x), (2) scatter (X,U) aceptados/rechazados
-> con región de aceptación sombreada, (3) histograma muestras vs f(x) teórica, (4) eficiencia experimental vs N (log scale)
-> con línea teórica. Más create_comprehensive_figure() 2x2 grid y save_all_plots(). Estilo seaborn-v0_8-whitegrid.
+> Genera el esqueleto de view/visualization.py con 4 funciones de gráficas Matplotlib (stubs con docstrings): (1) f(x) vs g(x) vs M*g(x), (2) scatter (X,U) aceptados/rechazados, (3) histograma muestras vs f(x) teórica, (4) eficiencia experimental vs N. Más create_comprehensive_figure() 2x2 grid y save_all_plots(). Estilo seaborn-v0_8-whitegrid. El estudiante implementará el código de gráficos completo.
 > ```
 
-> **Prompt 4 (Vista - GUI Streamlit):**
+> **Prompt 4 (Vista - Esqueleto GUI Streamlit):**
 > ```
-> Crea view/gui.py con Streamlit: sidebar para elegir distribución, N values, seed. Main area: métricas cards,
-> tabla resultados, 5 tabs (Distribuciones, Scatter, Histograma, Eficiencia, Vista Completa), expander con
-> 8 preguntas de control de la guía APE 009. Función run_streamlit_app() como entry point.
+> Genera el esqueleto de view/gui.py con Streamlit: sidebar para elegir distribución, N values, seed. Main area: métricas cards (stubs), tabla resultados (stub), 5 tabs (Distribuciones, Scatter, Histograma, Eficiencia, Vista Completa), expander con 8 preguntas de control. Función run_streamlit_app() como entry point. El estudiante completará la lógica de cada tab y visualizaciones.
 > ```
 
-> **Prompt 5 (Controlador y Main):**
+> **Prompt 5 (Controlador y Main - Esqueleto):**
 > ```
-> Implementa controller/simulation_controller.py con SimulationController class: run_simulations(),
-> save_plots(), export_csv(), export_json(), run_complete_workflow(). CLI main.py con argparse:
-> --gui, --distribution [1|2|both], -n valores, -s seed, -o output, --no-plots, --no-export, --port.
-> run_cli_mode() y run_gui_mode() que lanza streamlit via subprocess.
+> Genera el esqueleto de controller/simulation_controller.py con SimulationController class: run_simulations(), save_plots(), export_csv(), export_json(), run_complete_workflow() (firmas + docstrings). CLI main.py con argparse: --gui, --distribution [1|2|both], -n valores, -s seed, -o output, --no-plots, --no-export, --port. run_cli_mode() y run_gui_mode() (stubs). El estudiante implementará la lógica de orquestación completa.
 > ```
 
-> **Prompt 6 (Documentación):**
+> **Prompt 6 (Documentación - Base):**
 > ```
-> Genera README.md completo: descripción problema, tecnologías/versiones, árbol carpetas MVC,
-> instrucciones paso a paso clonar/venv/ejecutar CLI y GUI, guía exposición (regla ruleta 10 min),
-> declaración IA obligatoria con herramienta, alcance y 6 prompts principales.
+> Genera README.md base: descripción problema, tecnologías/versiones, árbol carpetas MVC, instrucciones paso a paso clonar/venv/ejecutar CLI y GUI, guía exposición (regla ruleta 10 min), declaración IA obligatoria. El estudiante completará los detalles técnicos, resultados y ejemplos de salida.
 > ```
 
 ### Verificación de originalidad

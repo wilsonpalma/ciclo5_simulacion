@@ -424,10 +424,10 @@ git checkout -b feature/nombre_integrante
 * **Herramienta utilizada**: [OpenCode](https://opencode.ai), asistente de
   programación basado en inteligencia artificial, ejecutado en la terminal.
 * **Uso dado**: la IA se utilizó como apoyo para **estructurar** el proyecto
-  (arquitectura MVC), **implementar** el código base (modelo con SimPy, métricas,
+  (arquitectura MVC), **generar el esqueleto/estructura base** del código (modelo con SimPy, métricas,
   controlador, vistas con Streamlit y Matplotlib), **redactar** las pruebas
   automatizadas, **redactar** este README y **revisar** errores durante el
-  desarrollo.
+  desarrollo. El estudiante completó la lógica de simulación, validó resultados y adaptó el código a los requisitos de la guía.
 * **Supervisión humana**: los integrantes del grupo deben **comprender** cada
   archivo, **ejecutar** las pruebas, **comprobar** que los resultados provienen de
   ejecuciones reales del modelo y **validar** los valores antes de presentarlos.
@@ -456,23 +456,22 @@ aquí para que la declaración siga siendo fiel a lo ocurrido.
 
 Actúa como desarrollador de software Python con experiencia en simulación de eventos discretos, SimPy, arquitectura MVC y desarrollo de aplicaciones educativas.
 
-Tu tarea es **implementar directamente en el repositorio el proyecto completo y funcional** correspondiente a la práctica 03 de la asignatura Simulación, de quinto ciclo de la carrera de Computación de la Universidad Nacional de Loja.
+Tu tarea es **generar el esqueleto/estructura base** del proyecto correspondiente a la práctica 03 de la asignatura Simulación, de quinto ciclo de la carrera de Computación de la Universidad Nacional de Loja.
 
 El proyecto consiste en simular un sistema de líneas de espera M/M/1, comparar sus resultados con las métricas teóricas y visualizar el comportamiento de la cola y los tiempos de espera.
 
-No te limites a proponer una arquitectura, generar un plan o mostrar ejemplos. Inspecciona el entorno de trabajo, crea los archivos necesarios, implementa la aplicación, ejecuta las pruebas disponibles, corrige los errores encontrados y deja el repositorio listo para que los estudiantes puedan ejecutarlo, comprenderlo y exponerlo en clase.
+Genera la arquitectura MVC base: crea los archivos necesarios con la estructura de carpetas (model/view/controller), clases principales con docstrings, requirements.txt, README.md base y .gitignore. El estudiante completará la lógica de simulación, implementará los algoritmos, ejecutará las pruebas y validará los resultados.
 
 ### Alcance actual del trabajo
 
 En esta fase se desarrolla exclusivamente el software y los archivos necesarios para su ejecución y mantenimiento.
 
-**Sí debes crear:**
-- Código fuente completo y modular.
-- Interfaz gráfica web local sencilla.
-- Pruebas automatizadas.
-- `requirements.txt`.
-- `README.md` con las instrucciones y el prompt de IA utilizado.
-- `.gitignore`.
+**Sí debes crear (esqueleto/estructura base):**
+- Estructura de carpetas MVC (model/view/controller) con `__init__.py`.
+- Clases principales con docstrings y type hints (sin lógica completa).
+- `requirements.txt` con dependencias declaradas.
+- `README.md` base con estructura, instalación y declaración de IA.
+- `.gitignore` excluyendo venv, __pycache__, etc.
 - Archivos de configuración estrictamente necesarios.
 
 **No debes elaborar todavía:**

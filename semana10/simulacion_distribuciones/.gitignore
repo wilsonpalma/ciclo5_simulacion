@@ -1,4 +1,27 @@
-.venv/
+# Entornos virtuales
 venv/
+.venv/
+env/
+
+# Caché Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+
+# Archivos temporales
+*.log
+*.tmp
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Resultados generados
+resultados/
+*.png
+*.csv

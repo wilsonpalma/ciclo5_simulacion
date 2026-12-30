@@ -65,18 +65,18 @@ simulacion_practica05_grupo02/
 
 ## Declaración explícita del uso de Inteligencia Artificial
 
-Se utilizó **ChatGPT (GPT-4)** como apoyo para:
+Se utilizó **ChatGPT (GPT-4)** / **Nemotron 3 Ultra (NVIDIA)** como apoyo para:
 
 - Consultar la estructura de patrones MVC en Python
+- Generar el esqueleto/estructura base: arquitectura MVC, carpetas model/view/controller, clases principales con docstrings
 - Revisar la implementación del algoritmo LCG con los parámetros dados
-- Organizar el código en módulos separados (model/view/controller)
 - Redactar este README.md siguiendo el formato solicitado
 
 **Prompt principal utilizado:**
 
-> Actúa como tutor de Simulación de Sistemas. Necesito implementar un Generador Congruencial Lineal (LCG) en Python con parámetros a=1664525, c=1013904223, m=2^32, seed=12345. El código debe usar arquitectura MVC con carpetas model/, view/, controller/. Generar 10000 valores, comparar primeros 20, analizar período, cambiar semilla. Incluir requirements.txt y README.md. No uses librerías externas, solo stdlib.
+> Genera la estructura base (esqueleto) en Python para LCG con arquitectura MVC (model/view/controller). Parámetros: a=1664525, c=1013904223, m=2^32, seed=12345. Solo realiza un esqueleto/estructura base: carpetas, clases principales con docstrings, requirements.txt, README base. El estudiante implementará la lógica del LCG (10000 valores, comparación primeras 20, análisis de período, cambio de semilla, exportación JSON, menú interactivo).
 
-El estudiante es responsable de revisar, probar y corregir el código según su comprensión y las normas de la asignatura.
+El estudiante es responsable de revisar, probar, completar la lógica y corregir el código según su comprensión y las normas de la asignatura.
 
 ## Uso de la aplicación
 

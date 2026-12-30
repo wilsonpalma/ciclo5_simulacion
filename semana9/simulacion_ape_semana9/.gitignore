@@ -1,77 +1,28 @@
-# =============================================================================
-# .gitignore - Simulación APE Semana 9
-# Según normas de la asignatura: NO subir entornos virtuales, cache, ni outputs
-# =============================================================================
-
-# Entornos virtuales (ESTRICTAMENTE PROHIBIDO subir según normas UNL)
+# Entornos virtuales
 venv/
 .venv/
 env/
-.env/
-virtualenv/
-pipenv/
-conda/
 
-# Python cache y bytecode
+# Caché Python
 __pycache__/
 *.py[cod]
 *$py.class
-.pycache/
 
-# Archivos de distribución y empaquetado
-*.egg-info/
-dist/
-build/
-*.egg
-*.whl
-
-# Archivos de salida generados en tiempo de ejecución
-output/
+# Archivos temporales
 *.log
 *.tmp
-*.temp
-
-# IDEs y editores
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.vscode/settings.json
-.vscode/launch.json
-
-# Sistema operativo
 .DS_Store
-Thumbs.db
-ehthumbs.db
-Desktop.ini
 
-# Jupyter Notebooks (checkpoints)
+# Jupyter
 .ipynb_checkpoints/
-*.ipynb.checkpoints
 
-# Streamlit
-.streamlit/secrets.toml
-
-# Variables de entorno sensibles
-.env
-.env.local
-.env.*.local
-
-# Cobertura y testing
+# pytest
+.pytest_cache/
 .coverage
 htmlcov/
-.pytest_cache/
-.tox/
-.mypy_cache/
-*.cover
 
-# Archivos de datos grandes (si se generan)
-*.parquet
-*.feather
-*.h5
-*.hdf5
-
-# =============================================================================
-# NOTA: El archivo requirements.txt SÍ se sube (obligatorio según docente)
-# =============================================================================
+# Gráficos y datos generados
+output/
+*.png
+*.csv
+*.json
